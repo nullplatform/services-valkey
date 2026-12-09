@@ -9,6 +9,13 @@
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 * the install module subscribes the agent channel to `telemetry` notifications
 
+## [0.7.1](https://github.com/nullplatform/services-valkey/compare/v0.7.0...v0.7.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update dependency opentofu/opentofu to v1.13.11 ([#59](https://github.com/nullplatform/services-valkey/issues/59)) ([d9e0d0e](https://github.com/nullplatform/services-valkey/commit/d9e0d0ee35b566b7112fb0742242d34125936650))
+
 ## [0.7.0](https://github.com/nullplatform/services-valkey/compare/v0.6.6...v0.7.0) (2026-11-19)
 
 
