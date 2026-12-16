@@ -9,6 +9,13 @@
 * the requirements module grants the agent role `cloudwatch:GetMetricStatistics` so metrics show
 * the install module subscribes the agent channel to `telemetry` notifications
 
+## [0.7.2](https://github.com/nullplatform/services-valkey/compare/v0.7.1...v0.7.2) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** bump nullplatform/scopes/worker-bridge from 2.0.7 to 2.0.9 ([#60](https://github.com/nullplatform/services-valkey/issues/60)) ([9fdb5df](https://github.com/nullplatform/services-valkey/commit/9fdb5dfa05ac58905ab771994e7858f76c036ab9))
+
 ## [0.7.1](https://github.com/nullplatform/services-valkey/compare/v0.7.0...v0.7.1) (2026-12-09)
 
 
